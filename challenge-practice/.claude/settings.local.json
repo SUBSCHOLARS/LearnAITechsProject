@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make build:*)",
+      "Bash(make run:*)",
+      "Bash(curl:*)",
+      "Bash(make stop:*)"
+    ]
+  }
+}
